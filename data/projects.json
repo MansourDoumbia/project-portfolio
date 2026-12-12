@@ -1,6 +1,53 @@
 {
   "projects": [
     {
+      "id": "ece155-autonomous-quadrotor",
+      "title": "Feedback Control of an Autonomous Quadrotor",
+      "org": "ECE155 Final Project",
+      "role": "Mechanical Design, Assembly and Safety",
+      "dates": "2026",
+      "sortKey": "2026-12",
+      "summary": "Autonomous quadrotor that takes off, holds its height and position, and lands on a single command, using cascaded PID control with IMU, laser rangefinder, and optical-flow feedback.",
+      "tags": ["Controls", "Embedded Systems", "Robotics", "Mechanical Design", "Flight Testing"],
+      "tools": ["C++", "Python", "ESP32-S3", "Teensy 4.1", "PID", "BNO086 IMU", "Optical Flow", "3D Printing"],
+      "photos": [
+        {
+          "src": "https://mansourdoumbia.github.io/ece155-team10-website/media/photo1.jpg",
+          "alt": "The finished quadrotor",
+          "caption": "The finished quadrotor on its 330 mm frame.",
+          "hero": true
+        },
+        {
+          "src": "https://mansourdoumbia.github.io/ece155-team10-website/media/photo4.jpg",
+          "alt": "Flight controller tray",
+          "caption": "Final flight controller: ESP32-S3, BNO086 IMU, and 5 V regulator in a 3D-printed tray."
+        },
+        {
+          "src": "https://mansourdoumbia.github.io/ece155-team10-website/figures/block_diagram.png",
+          "alt": "Feedback control block diagram",
+          "caption": "Cascaded control architecture: optical-flow position and rangefinder height loops set the targets of the attitude and rate loops."
+        }
+      ],
+      "videos": [],
+      "whatIDid": [
+        "Handled mechanical design and assembly of the quadrotor: a 330 mm frame with four brushless motors, an IMU, and a downward-facing rangefinder and optical-flow sensor.",
+        "Ran flight-test safety, with indoor tethered test flights and motor-by-motor checks before each flight.",
+        "Helped move the drone to a new ESP32-S3 flight computer after the Teensy 4.1 failed three days before Demo Day, including IMU calibration, motor checks, and the first hovers."
+      ],
+      "results": [
+        "Held roll and pitch to 0.2-0.8 degrees (1 sigma) in hover and height within 2 cm of target at 0.3 m and 1.0 m.",
+        "Optical-flow feedback cut drift speed from 0.18 m/s to 0.04 m/s and removed the lift-off disturbance in about 1.4 s.",
+        "Flew 10 logged autonomous hovers on two flight computers and a live untethered flight at Demo Day."
+      ],
+      "links": [
+        { "label": "Project website", "href": "https://mansourdoumbia.github.io/ece155-team10-website/" },
+        { "label": "Final report", "href": "https://mansourdoumbia.github.io/ece155-team10-website/ECE155_Team10_Final_Report.pdf" },
+        { "label": "Demo Day poster", "href": "https://mansourdoumbia.github.io/ece155-team10-website/ECE155_Team10_Poster.pdf" },
+        { "label": "Flight video", "href": "https://mansourdoumbia.github.io/ece155-team10-website/#flight" }
+      ],
+      "featured": false
+    },
+    {
       "id": "uwb-field-robot-state-estimation",
       "title": "UWB State Estimation for Encoderless Field Robots",
       "org": "MIT AeroAstro",
