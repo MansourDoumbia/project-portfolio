@@ -45,7 +45,8 @@
         { "label": "Demo Day poster", "href": "https://mansourdoumbia.github.io/ece155-team10-website/ECE155_Team10_Poster.pdf" },
         { "label": "Flight video", "href": "https://mansourdoumbia.github.io/ece155-team10-website/#flight" }
       ],
-      "featured": false
+      "featured": true,
+      "featuredOrder": 4
     },
     {
       "id": "uwb-field-robot-state-estimation",
@@ -366,8 +367,7 @@
       "links": [
         { "label": "GitHub repository", "href": "https://github.com/MansourDou/StuddyBuddy" }
       ],
-      "featured": true,
-      "featuredOrder": 4
+      "featured": false
     },
     {
       "id": "accel-launcher",
