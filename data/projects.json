@@ -351,44 +351,46 @@
     },
     {
       "id": "mind-controlled-rover",
-      "title": "Bioelectric Signal Processing for Embedded Rover Control",
-      "org": "ES50 Final Project",
-      "role": "Designer and Developer",
+      "title": "EMG-Triggered Boe-Bot with Sensor Feedback",
+      "org": "ES50 Final Project, The Flexecutioners",
+      "role": "Team Member, Embedded Firmware",
       "dates": "2025",
       "sortKey": "2025-01",
-      "summary": "Embedded system that processes EEG and EMG bioelectric signals to control a mobile robotic platform.",
-      "tags": ["Signal Processing", "Embedded Systems", "Controls"],
-      "tools": ["Arduino", "MATLAB"],
+      "summary": "Two-person project that moves a Boe-Bot one step per forearm muscle flex, reading EMG through a SpikerBox, detecting flexes in Python, and running the motors, LED status lights, and an ultrasonic obstacle stop on an Arduino MKR Zero.",
+      "tags": ["Embedded Systems", "Signal Processing", "Robotics", "Human-Machine Interface", "Controls"],
+      "tools": ["Arduino MKR Zero", "Python", "pySerial", "Matplotlib", "SpikerBox", "Ultrasonic Sensor"],
       "photos": [
         {
           "src": "assets/photos/BoeBotRover.JPG",
-          "alt": "Boebot Rover",
-          "caption": "Mobile rover platform used for signal-controlled testing.",
+          "alt": "Boe-Bot with an Arduino MKR Zero, LED breadboard, and ultrasonic sensor on top",
+          "caption": "The Boe-Bot with the Arduino MKR Zero, the LED status breadboard, and the ultrasonic sensor mounted on the chassis.",
           "hero": true
         },
         {
           "src": "assets/photos/EEG_Graphs.png",
-          "alt": "EEG and EMG waveform capture",
-          "caption": "Captured EEG and EMG waveforms used for signal characterization."
+          "alt": "Live EMG trace of a muscle flex on a laptop screen",
+          "caption": "A flex on the live EMG trace, with the robot's Arduino firmware open behind it."
         },
         {
           "src": "assets/photos/MansourMindControlledRover.png",
-          "alt": "Testing embedded rover system",
-          "caption": "System integration and testing of signal-driven control logic."
+          "alt": "Mansour at a laptop with the SpikerBox and the robot's control board",
+          "caption": "Testing at the laptop, with the SpikerBox in its clear case on the right and the robot's control board in front."
         }
       ],
       "videos": [],
       "whatIDid": [
-        "Developed signal-processing logic to extract frequency-domain features from EEG and EMG measurements.",
-        "Implemented embedded control mapping between extracted signal features and rover motion states.",
-        "Standardized test setup and data collection procedures to improve repeatability."
+        "Built the system as one of a two-person team with Enan, who wrote the Python side: rebuilding EMG samples from the SpikerBox data stream, the flex-detection state machine, and the serial link between the SpikerBox and the robot.",
+        "Wrote the Arduino MKR Zero firmware that turns each step command from the laptop into a 250 ms forward move, driving the continuous-rotation servos with per-servo calibrated stop pulses and a fixed speed offset.",
+        "Added the ultrasonic safety check that blocks a step unless the path is clear, and the LED status lights: green while moving, red when idle or blocked.",
+        "Assembled the hardware, placed and calibrated the sensors, and debugged wiring and hardware-software timing together with Enan."
       ],
       "results": [
-        "Achieved consistent rover response under controlled test conditions.",
-        "Identified transient overshoot behavior and proposed mitigation strategies through control logic refinement."
+        "Each flex moves the robot exactly one step: hysteresis thresholds (400 to trigger, 100 to reset), a two-sample debounce, and a two-state machine keep a held or noisy flex from triggering again.",
+        "The signal chain runs live from forearm to wheels: the SpikerBox filters the EMG (60 Hz notch, 0.6 to 108 Hz band-pass), samples it at 10 kHz with 10-bit resolution, and streams it at 222,222 baud to Python, which sends one-byte step commands to the robot at 9,600 baud.",
+        "The robot holds still when the ultrasonic sensor sees an obstacle within 15 cm."
       ],
       "links": [
-        { "label": "Project report", "href": "assets/docs/ES50 Final Project Report.pdf" }
+        { "label": "Final report", "href": "assets/docs/ES50 Final Project Report.pdf" }
       ],
       "featured": true,
       "featuredOrder": 7
