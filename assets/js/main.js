@@ -254,12 +254,13 @@ function experienceCard(item) {
 
   let featured = allProjects.filter(p => p.featured);
   featured.sort((a, b) => (a.featuredOrder ?? 999) - (b.featuredOrder ?? 999));
-  if (!featured.length) featured = allProjects.slice(0, 6);
+  const maxFeatured = 8;
+  if (!featured.length) featured = allProjects.slice(0, maxFeatured);
 
   const grid = document.getElementById("featuredGrid");
   if (grid) {
     grid.innerHTML = "";
-    featured.slice(0, 6).forEach(p => grid.appendChild(projectCard(p)));
+    featured.slice(0, maxFeatured).forEach(p => grid.appendChild(projectCard(p)));
   }
 })().catch(err => {
   console.error(err);

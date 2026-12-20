@@ -159,6 +159,25 @@
         wrap.appendChild(title);
       }
 
+      if (v.src) {
+        const video = document.createElement("video");
+        video.src = v.src;
+        if (v.poster) video.poster = v.poster;
+        video.controls = true;
+        video.preload = "metadata";
+        video.playsInline = true;
+        video.setAttribute("aria-label", v.label || "Project video");
+        video.style.display = "block";
+        video.style.maxWidth = "100%";
+        video.style.maxHeight = "70vh";
+        video.style.margin = "0 auto";
+        video.style.borderRadius = "14px";
+        video.style.border = "1px solid var(--border)";
+        video.style.background = "#000";
+        wrap.appendChild(video);
+        return wrap;
+      }
+
       const src = youtubeEmbedUrl(v);
       if (!src) {
         const msg = document.createElement("p");

@@ -99,6 +99,68 @@
       "featured": false
     },
     {
+      "id": "es51-turf-wars-robot",
+      "title": "Skid-Steer Collection Robot for Turf Wars",
+      "org": "ES51 Final Project, Team 7",
+      "role": "Team Member, Concept Development",
+      "dates": "2026",
+      "sortKey": "2026-04",
+      "summary": "Radio-controlled competition robot built by a four-person team for ES51 Turf Wars, with a belt-driven acrylic chassis that climbs 30 degree ramps and a folding three-servo crane and scoop for collecting field objects.",
+      "tags": ["Robotics", "Mechanical Design", "Fabrication", "Concept Selection", "Competition"],
+      "tools": ["SolidWorks", "Laser Cutting", "3D Printing", "Lathe", "Silicone Casting", "Pugh Matrix"],
+      "photos": [
+        {
+          "src": "assets/photos/ES51_Final_Robot.jpg",
+          "alt": "Orange acrylic Turf Wars robot on turf with its crane raised",
+          "caption": "Final robot on the competition turf, with the crane unfolded and the scoop raised.",
+          "hero": true
+        },
+        {
+          "src": "assets/photos/ES51_CAD_Model.jpg",
+          "alt": "SolidWorks model of the robot",
+          "caption": "Final SolidWorks model: laser-cut acrylic chassis, treaded wheels, and the two-servo crane linkage carrying the scoop."
+        },
+        {
+          "src": "assets/photos/ES51_Crane_Assembly.jpg",
+          "alt": "Crane arm on its servo mount on the chassis",
+          "caption": "The crane arm on its servo mount during assembly on the turf."
+        },
+        {
+          "src": "assets/photos/ES51_Gear_Stage.jpg",
+          "alt": "Spur-gear reduction on a kit gearmotor",
+          "caption": "Spur-gear reduction driven by a kit gearmotor, with shafts in plastic bushings and an aluminum angle support."
+        },
+        {
+          "src": "assets/photos/ES51_Laser_Cutting.jpg",
+          "alt": "Mansour at the laser cutter with the chassis layout on screen",
+          "caption": "At the laser cutter, cutting chassis parts from orange acrylic sheet."
+        }
+      ],
+      "videos": [
+        {
+          "label": "Drive test on smooth ground",
+          "src": "assets/videos/ES51_Drive_Test.mp4",
+          "poster": "assets/photos/ES51_Drive_Test_Poster.jpg"
+        }
+      ],
+      "whatIDid": [
+        "Designed and built the robot as one of a four-person team with Suhani Sharma (analysis, calculations, and bill of materials), Vaughn Chum (final solution, CAD, and drawings), and Phillip Mosley (CAD and report images).",
+        "Laser cut chassis parts from orange acrylic.",
+        "Wrote the report's concept-development section: the build constraints (an 11 in starting cube, limited acrylic sheet, and a six-motor limit), six success criteria, and the Pugh matrix in which the skid-steer concept scored +4 against a scoop baseline and the crane scored -4.",
+        "Wrote the abstract and the team reflection, including the analysis of the round-3 linkage failure and the lessons on component checks, transmitter calibration, and pilot training."
+      ],
+      "results": [
+        "Team analysis sized a 4.5:1 gear reduction to climb the 30 degree ramp with a factor of safety of 2, and checked traction, tipping, arm bending (material factor of safety about 12), and bushing loads.",
+        "The drivetrain consistently climbed the ramps, and in testing the scoop picked up every field object except the hockey puck.",
+        "At 2.83 kg the robot was light enough to win several competition tiebreakers. In round 3, a misidentified servo and a miscalibrated transmitter left the crane linkage uncontrollable, so the robot could no longer collect objects and no longer fit the starting box."
+      ],
+      "links": [
+        { "label": "Final report", "href": "assets/docs/ES51 Final Report - Team 7.pdf" }
+      ],
+      "featured": true,
+      "featuredOrder": 3
+    },
+    {
       "id": "nasa-lspace",
       "title": "NASA L'SPACE Swarm Robotics",
       "org": "NASA L'SPACE Program",
@@ -329,7 +391,7 @@
         { "label": "Project report", "href": "assets/docs/ES50 Final Project Report.pdf" }
       ],
       "featured": true,
-      "featuredOrder": 3
+      "featuredOrder": 7
     },
     {
       "id": "studdy-buddy-app",
@@ -367,7 +429,8 @@
       "links": [
         { "label": "GitHub repository", "href": "https://github.com/MansourDou/StuddyBuddy" }
       ],
-      "featured": false
+      "featured": true,
+      "featuredOrder": 8
     },
     {
       "id": "accel-launcher",
