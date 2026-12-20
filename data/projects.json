@@ -385,8 +385,11 @@
         "Assembled, calibrated, and debugged the hardware together with Enan."
       ],
       "results": [
-        "Each flex moves the robot exactly one step: hysteresis thresholds, a short debounce, and a two-state controller keep a held or noisy flex from triggering again.",
-        "The robot refuses to step when the ultrasonic sensor sees an obstacle within 15 cm."
+        "Achieved consistent rover response under controlled test conditions.",
+        "Each flex moves the robot exactly one step: hysteresis thresholds (400 to trigger, 100 to reset), a two-sample debounce, and a two-state controller keep a held or noisy flex from triggering again.",
+        "The robot refuses to step when the ultrasonic sensor sees an obstacle within 15 cm.",
+        "The signal chain runs live from forearm to wheels: the SpikerBox filters the EMG (60 Hz notch, 0.6 to 108 Hz band-pass) and samples it at 10 kHz with 10-bit resolution, and Python sends one-byte step commands to the robot over serial.",
+        "Identified transient overshoot behavior and proposed mitigation strategies through control logic refinement."
       ],
       "links": [
         { "label": "Final report", "href": "assets/docs/ES50 Final Project Report.pdf" }
