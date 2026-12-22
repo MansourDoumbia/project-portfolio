@@ -4,12 +4,12 @@
       "id": "ece155-autonomous-quadrotor",
       "title": "Feedback Control of an Autonomous Quadrotor",
       "org": "ECE155 Final Project",
-      "role": "Mechanical Design, Assembly and Safety",
+      "role": "Flight Software, Controls, Mechanical Design and Flight Testing",
       "dates": "2026",
       "sortKey": "2026-12",
       "summary": "Autonomous quadrotor that takes off, holds its height and position, and lands on a single command, using cascaded PID control with IMU, laser rangefinder, and optical-flow feedback.",
       "tags": ["Controls", "Embedded Systems", "Robotics", "Mechanical Design", "Flight Testing"],
-      "tools": ["C++", "Python", "ESP32-S3", "Teensy 4.1", "PID", "BNO086 IMU", "Optical Flow", "3D Printing"],
+      "tools": ["C++", "Python", "ESP32-S3", "Teensy 4.1", "PID", "BNO086 IMU", "Optical Flow", "3D Printing", "FreeRTOS", "Bluetooth LE"],
       "photos": [
         {
           "src": "https://mansourdoumbia.github.io/ece155-team10-website/media/photo1.jpg",
@@ -30,12 +30,14 @@
       ],
       "videos": [],
       "whatIDid": [
-        "Handled mechanical design and assembly of the quadrotor: a 330 mm frame with four brushless motors, an IMU, and a downward-facing rangefinder and optical-flow sensor.",
-        "Ran flight-test safety, with indoor tethered test flights and motor-by-motor checks before each flight.",
-        "Helped move the drone to a new ESP32-S3 flight computer after the Teensy 4.1 failed three days before Demo Day, including IMU calibration, motor checks, and the first hovers."
+        "Rebuilt the team's initial flight code into a simpler 500 Hz cascaded controller: optical-flow position and velocity hold, angle and rate PID loops, altitude PID, and heading hold, mixed to four motors.",
+        "Ported the flight controller from the Teensy 4.1 to a dual-core ESP32-S3 after the Teensy failed three days before Demo Day, reading the BNO086 IMU in its own FreeRTOS task so sensor reads never delay the control loop.",
+        "Built a Python Bluetooth LE ground station for wireless commands and 20 Hz logging of 43 telemetry channels, with a 300 ms kill switch and automatic landing within 1 s of losing the link.",
+        "Designed and assembled the 330 mm frame with 3D-printed mounts for the flight controller, IMU, rangefinder and optical-flow sensor, and ran flight-test safety: tethered indoor flights, motor-by-motor checks, IMU calibration, and diagnosing motor and ESC faults from flight logs."
       ],
       "results": [
         "Held roll and pitch to 0.2-0.8 degrees (1 sigma) in hover and height within 2 cm of target at 0.3 m and 1.0 m.",
+        "Held position within 5-6 cm in hover, against the course's 15 cm target.",
         "Optical-flow feedback cut drift speed from 0.18 m/s to 0.04 m/s and removed the lift-off disturbance in about 1.4 s.",
         "Flew 10 logged autonomous hovers on two flight computers and a live untethered flight at Demo Day."
       ],
