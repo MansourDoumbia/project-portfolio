@@ -28,7 +28,13 @@
           "caption": "Cascaded control architecture: optical-flow position and rangefinder height loops set the targets of the attitude and rate loops."
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "label": "Demo Day flight demonstration, flown on the ESP32-S3 controller",
+          "src": "assets/videos/ECE155_Demo_Flight.mp4",
+          "poster": "assets/photos/ECE155_Demo_Flight_Poster.jpg"
+        }
+      ],
       "whatIDid": [
         "Rebuilt the team's initial flight code into a simpler 500 Hz cascaded controller: optical-flow position and velocity hold, angle and rate PID loops, altitude PID, and heading hold, mixed to four motors.",
         "Ported the flight controller from the Teensy 4.1 to a dual-core ESP32-S3 after the Teensy failed three days before Demo Day, reading the BNO086 IMU in its own FreeRTOS task so sensor reads never delay the control loop.",
