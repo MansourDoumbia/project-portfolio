@@ -28,7 +28,13 @@
           "caption": "Cascaded control architecture: optical-flow position and rangefinder height loops set the targets of the attitude and rate loops."
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "label": "Hover flight: takeoff, hold and landing",
+          "src": "assets/videos/ECE155_Hover_Flight.mp4",
+          "poster": "assets/photos/ECE155_Hover_Flight_Poster.jpg"
+        }
+      ],
       "whatIDid": [
         "Rebuilt the team's initial flight code into a simpler 500 Hz cascaded controller: optical-flow position and velocity hold, angle and rate PID loops, altitude PID, and heading hold, mixed to four motors.",
         "Ported the flight controller from the Teensy 4.1 to a dual-core ESP32-S3 after the Teensy failed three days before Demo Day, reading the BNO086 IMU in its own FreeRTOS task so sensor reads never delay the control loop.",
@@ -237,8 +243,7 @@
         { "label": "Design equations", "href": "assets/docs/cohetes_f1c95d6e472d.pdf" },
         { "label": "Project files", "href": "https://drive.google.com/drive/folders/1c0qLt7m4__hC5UI1eSCV0M2ZMeOmGJcU" }
       ],
-      "featured": true,
-      "featuredOrder": 1
+      "featured": false
     },
     {
       "id": "model-rocketry-tvc-airbrakes",
@@ -435,8 +440,7 @@
       "links": [
         { "label": "GitHub repository", "href": "https://github.com/MansourDou/StuddyBuddy" }
       ],
-      "featured": true,
-      "featuredOrder": 8
+      "featured": false
     },
     {
       "id": "accel-launcher",
