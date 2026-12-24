@@ -237,8 +237,7 @@
         { "label": "Design equations", "href": "assets/docs/cohetes_f1c95d6e472d.pdf" },
         { "label": "Project files", "href": "https://drive.google.com/drive/folders/1c0qLt7m4__hC5UI1eSCV0M2ZMeOmGJcU" }
       ],
-      "featured": true,
-      "featuredOrder": 1
+      "featured": false
     },
     {
       "id": "model-rocketry-tvc-airbrakes",
