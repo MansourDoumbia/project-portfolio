@@ -37,13 +37,13 @@
       ],
       "whatIDid": [
         "Rebuilt the team's initial flight code into a simpler 500 Hz cascaded controller: optical-flow position and velocity hold, angle and rate PID loops, altitude PID, and heading hold, mixed to four motors.",
-        "Ported the flight controller from the Teensy 4.1 to a dual-core ESP32-S3 after the Teensy failed three days before Demo Day, reading the BNO086 IMU in its own FreeRTOS task so sensor reads never delay the control loop.",
+        "Ported the flight controller from the Teensy 4.1 to a dual-core ESP32-S3 after the Teensy failed three days before Demo Day, reading the BNO086 IMU on one core and running the control loop on the other so sensor reads never delay it.",
         "Built a Python Bluetooth LE ground station for wireless commands and 20 Hz logging of 43 telemetry channels, with a 300 ms kill switch and automatic landing within 1 s of losing the link.",
         "Designed and assembled the 330 mm frame with 3D-printed mounts for the flight controller, IMU, rangefinder and optical-flow sensor, and ran flight-test safety: tethered indoor flights, motor-by-motor checks, IMU calibration, and diagnosing motor and ESC faults from flight logs."
       ],
       "results": [
-        "Held roll and pitch to 0.2-0.8 degrees (1 sigma) in hover and height within 2 cm of target at 0.3 m and 1.0 m.",
-        "Held position within 5-6 cm in hover, against the course's 15 cm target.",
+        "Held hover height within 2 cm of target at 0.3 m and 1.0 m, and roll and pitch to about 0.25 degrees (1 sigma) in the best hovers.",
+        "Held position within 5-6 cm in hover, 2.5x better than the course's 15 cm target.",
         "Optical-flow feedback cut drift speed from 0.18 m/s to 0.04 m/s and removed the lift-off disturbance in about 1.4 s.",
         "Flew 10 logged autonomous hovers on two flight computers and a live untethered flight at Demo Day."
       ],
@@ -60,22 +60,22 @@
       "id": "uwb-field-robot-state-estimation",
       "title": "UWB State Estimation for Encoderless Field Robots",
       "org": "MIT AeroAstro",
-      "role": "Researcher",
+      "role": "Undergraduate Researcher",
       "dates": "2026 - Present",
       "sortKey": "2026-08",
-      "summary": "State-estimation research for field robots without built-in positional measurements, using ultra-wideband antennas and RF sensing.",
+      "summary": "UWB-based state estimator for encoderless hydraulic robots that reconstructs joint states and end-effector position from distributed RF ranging, validated against joint encoders on custom testbeds.",
       "tags": ["Robotics", "State Estimation", "RF Sensing", "Hardware Testing"],
-      "tools": ["UWB", "RF Sensing", "Modeling", "Python", "Hardware Testing"],
+      "tools": ["UWB", "RF Sensing", "Nonlinear Least Squares", "Kinematic Modeling", "Python", "Hardware Testing"],
       "photos": [],
       "videos": [],
       "whatIDid": [
-        "Developing a state-estimation system for encoderless field robots using ultra-wideband antennas.",
-        "Integrating RF sensing, modeling, and hardware testing to estimate joint states and accurate 3D positions.",
-        "Building the sensing and validation workflow around robots that do not provide native positional measurements."
+        "Developed a UWB-based state estimator for encoderless hydraulic robots, using nonlinear least-squares optimization, kinematic modeling, and distributed RF ranging to reconstruct joint states and end-effector positions.",
+        "Designed and fabricated 2- and 3-DOF servo-actuated testbeds, integrating up to five UWB nodes to automate data acquisition.",
+        "Validated the estimator experimentally against joint encoder measurements."
       ],
       "results": [
-        "Established the technical direction for RF-based state estimation on encoderless robotic hardware.",
-        "Current work is in active research and test integration."
+        "Achieved 4.86 degree angular RMSE against joint encoder measurements.",
+        "Achieved end-effector localization RMSE of 11.2 cm over 2 m."
       ],
       "links": [],
       "featured": false
@@ -87,20 +87,20 @@
       "role": "Mechanical Engineering Intern",
       "dates": "2026",
       "sortKey": "2026-05",
-      "summary": "Mechanical test hardware, RF measurement automation, and COMSOL modeling for voltage-controlled antenna beam pointing.",
+      "summary": "Mechanical test hardware, RF measurement automation, and COMSOL modeling for bias-controlled antenna beam pointing.",
       "tags": ["RF Systems", "Mechanical Design", "Automation", "COMSOL", "DFM/DFA"],
-      "tools": ["SolidWorks", "Python", "VNA", "Gimbal", "COMSOL", "FEA"],
+      "tools": ["SolidWorks", "Python", "VNA", "Gimbal", "COMSOL", "FEA", "Tolerance Analysis", "Genetic/Covariance-Matrix Optimization"],
       "photos": [],
       "videos": [],
       "whatIDid": [
-        "Designed antenna test jigs and mounts in SolidWorks, produced technical drawings, and used FEA to verify displacement under compressive loading.",
-        "Built Python closed-loop VNA/gimbal software for +/-60 degree azimuth and +/-40 degree elevation antenna scans.",
-        "Modeled liquid-crystal dielectric tensors across PCB structures in COMSOL to validate electromagnetic behavior.",
-        "Used load analysis and DFM/DFA feedback to evaluate PCB manufacturability and voltage-controlled beam-pointing design changes."
+        "Designed antenna test jigs and mounts in SolidWorks, produced technical drawings, and used FEA and tolerance analysis to verify compressive loading and manufacturability.",
+        "Built Python closed-loop VNA/gimbal software for +/-60 degree azimuth and +/-40 degree elevation antenna scans in 0.5 degree steps, and integrated genetic and covariance-matrix optimization.",
+        "Modeled liquid-crystal dielectric tensors across PCB structures in COMSOL to validate dielectric behavior.",
+        "Used the modeling results to drive DFM/DFA changes for bias-controlled beam pointing."
       ],
       "results": [
-        "Reduced sidelobe noise levels 8-10 dB and improved antenna gain 10-15 dB.",
-        "Reduced a 38,000-point Ka-band antenna scan from about 3 hours to about 1 hour.",
+        "Improved sidelobe level 8-10 dB and antenna gain 10-15 dB.",
+        "Cut a 38,000-point Ka-band antenna scan from about 3 hours to about 1.5 hours.",
         "Verified gain and pointing against 2D radiation patterns."
       ],
       "links": [],

@@ -17,7 +17,7 @@
     "school": "Harvard University",
     "location": "Cambridge, MA",
     "degree": "S.B. Mechanical Engineering; Neuroscience Secondary",
-    "expected": "Expected 2028",
+    "expected": "Expected May 2028",
     "gpa": "3.7/4.0"
   },
 
@@ -56,26 +56,30 @@
     "Rust",
     "Git",
     "MIG Welding",
+    "Machining",
     "NASA GMAT"
   ],
 
   "courses": [
-    "Computer-Aided Design",
-    "Mechanical Systems",
+    "Controls",
     "Thermodynamics",
-    "Control Systems",
-    "Space Science and Engineering"
+    "Space Systems",
+    "Machine Design",
+    "Electrical Engineering",
+    "Robotics",
+    "Fluid Mechanics"
   ],
 
   "experience": [
     {
       "org": "MIT AeroAstro",
-      "role": "Researcher",
+      "role": "Undergraduate Researcher",
       "location": "Cambridge, MA",
       "dates": "August 2026 - Present",
       "bullets": [
-        "Developing a state-estimation system for encoderless field robots using ultra-wideband antennas.",
-        "Integrating RF sensing, modeling, and hardware testing to estimate joint states and accurate 3D positions."
+        "Developed a UWB-based state estimator for encoderless hydraulic robots, using nonlinear least-squares optimization, kinematic modeling, and distributed RF ranging to reconstruct joint states and end-effector positions.",
+        "Designed and fabricated 2- and 3-DOF servo-actuated testbeds, integrating up to five UWB nodes to automate data acquisition.",
+        "Experimentally validated UWB-based state estimation against joint encoder measurements, achieving 4.86 degree angular RMSE and end-effector localization RMSE of 11.2 cm over 2 m."
       ]
     },
     {
@@ -84,10 +88,10 @@
       "location": "New Haven, CT",
       "dates": "May 2026 - August 2026",
       "bullets": [
-        "Designed antenna test jigs and mounts in SolidWorks, produced technical drawings, and used FEA to verify displacement under compressive loading.",
-        "Decreased sidelobe noise levels 8-10 dB and improved antenna gain 10-15 dB by building Python closed-loop VNA/gimbal software for +/-60 degree azimuth and +/-40 degree elevation scans.",
-        "Modeled liquid-crystal dielectric tensors across PCB structures in COMSOL and drove DFM/DFA changes for voltage-controlled beam pointing.",
-        "Reduced a 38,000-point Ka-band antenna scan from about 3 hours to about 1 hour by automating VNA data acquisition and gimbal motion."
+        "Designed SolidWorks antenna test jigs and mounts, produced technical drawings, and used FEA and tolerance analysis to verify compressive loading and manufacturability.",
+        "Improved sidelobe level 8-10 dB and antenna gain 10-15 dB by building Python closed-loop VNA/gimbal software for +/-60 degree azimuth and +/-40 degree elevation scans and integrating genetic and covariance-matrix optimization.",
+        "Modeled liquid-crystal dielectric tensors across PCB structures in COMSOL, validating dielectric behavior and driving DFM/DFA changes for bias-controlled beam pointing.",
+        "Cut a 38,000-point Ka-band antenna scan from about 3 hours to about 1.5 hours by automating VNA data acquisition and gimbal motion in 0.5 degree steps, while verifying gain and pointing against 2D radiation patterns."
       ]
     },
     {
@@ -122,7 +126,7 @@
     {
       "org": "Harvard University Satellite Team",
       "role": "Mechanical Subteam",
-      "location": "Boston, MA",
+      "location": "Cambridge, MA",
       "dates": "January 2025 - May 2025",
       "bullets": [
         "Wrote NASA GMAT scripts to simulate satellite orbital and atmospheric trajectories, verifying mission feasibility and lifespan."
@@ -130,7 +134,7 @@
     },
     {
       "org": "Brothers Auto-Repair Shop",
-      "role": "Bodyworker and Customer Service",
+      "role": "Bodyworker and Customer Service Representative",
       "location": "New York, NY",
       "dates": "September 2021 - September 2024",
       "bullets": [
