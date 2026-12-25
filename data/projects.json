@@ -54,7 +54,7 @@
         { "label": "Flight video", "href": "https://mansourdoumbia.github.io/ece155-team10-website/#flight" }
       ],
       "featured": true,
-      "featuredOrder": 4
+      "featuredOrder": 2
     },
     {
       "id": "uwb-field-robot-state-estimation",
@@ -90,8 +90,21 @@
       "summary": "Mechanical test hardware, RF measurement automation, and COMSOL modeling for bias-controlled antenna beam pointing.",
       "tags": ["RF Systems", "Mechanical Design", "Automation", "COMSOL", "DFM/DFA"],
       "tools": ["SolidWorks", "Python", "VNA", "Gimbal", "COMSOL", "FEA", "Tolerance Analysis", "Genetic/Covariance-Matrix Optimization"],
-      "photos": [],
-      "videos": [],
+      "photos": [
+        {
+          "src": "assets/photos/Carillon_Gimbal_Scan.jpg",
+          "alt": "Antenna under test on a two-axis gimbal inside a foam-lined test enclosure",
+          "caption": "Antenna under test on the two-axis gimbal inside the foam-lined test enclosure.",
+          "hero": true
+        }
+      ],
+      "videos": [
+        {
+          "label": "Automated gimbal scan: the antenna sweeping in azimuth and elevation",
+          "src": "assets/videos/Carillon_Gimbal_Scan.mp4",
+          "poster": "assets/photos/Carillon_Gimbal_Scan.jpg"
+        }
+      ],
       "whatIDid": [
         "Designed antenna test jigs and mounts in SolidWorks, produced technical drawings, and used FEA and tolerance analysis to verify compressive loading and manufacturability.",
         "Built Python closed-loop VNA/gimbal software for +/-60 degree azimuth and +/-40 degree elevation antenna scans in 0.5 degree steps, and integrated genetic and covariance-matrix optimization.",
@@ -104,7 +117,8 @@
         "Verified gain and pointing against 2D radiation patterns."
       ],
       "links": [],
-      "featured": false
+      "featured": true,
+      "featuredOrder": 1
     },
     {
       "id": "es51-turf-wars-robot",
@@ -166,7 +180,7 @@
         { "label": "Final report", "href": "assets/docs/ES51 Final Report - Team 7.pdf" }
       ],
       "featured": true,
-      "featuredOrder": 3
+      "featuredOrder": 4
     },
     {
       "id": "nasa-lspace",
@@ -285,7 +299,7 @@
         { "label": "Flight video", "href": "https://www.youtube.com/watch?v=Pr0mVHKWC3w&t=6s" }
       ],
       "featured": true,
-      "featuredOrder": 2
+      "featuredOrder": 3
     },
     {
       "id": "biorobotics-terrain-classification",

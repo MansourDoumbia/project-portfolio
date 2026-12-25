@@ -23,10 +23,11 @@
 
   "quickFacts": [
     "Harvard Mechanical Engineering S.B.",
+    "U.S. Citizen",
     "MIT AeroAstro UWB state estimation",
     "Carillon RF antenna testing",
     "NASA L'SPACE final-review mission concept",
-    "Pulsejet and autonomous rocketry builds"
+    "Autonomous quadrotor and rocketry builds"
   ],
 
   "strengths": [
@@ -101,7 +102,7 @@
       "dates": "August 2025 - May 2026",
       "bullets": [
         "Secured $10k in funding and co-led an 8-person team to develop a 40-page mission concept selected for final review by NASA.",
-        "Aided design and prototyping of a multi-robot system, creating CAD with GD&T while integrating actuators and sensors."
+        "Aided in design and prototyping of a multi-robot system, creating CAD models with GD&T."
       ]
     },
     {
@@ -110,7 +111,7 @@
       "location": "Cambridge, MA",
       "dates": "August 2025 - January 2026",
       "bullets": [
-        "Improved terrain classification accuracy from 85% to 92% for robotic navigation by developing a PointNet-based ML model."
+        "Developed a PointNet-based ML model, improving terrain classification accuracy from 85% to 92% for robotic navigation."
       ]
     },
     {
@@ -119,8 +120,7 @@
       "location": "New York, NY",
       "dates": "May 2025 - September 2025",
       "bullets": [
-        "Built an identity-verification and information-retrieval prototype with under 300 ms latency using Kotlin and C++ for XREAL AR glasses.",
-        "Integrated OpenAI Whisper and a TensorFlow/Keras Siamese network; raised $10k in pre-seed funding and engaged strategic stakeholders including IQT."
+        "Built an XREAL AR identity-verification and information-retrieval prototype in Kotlin/C++, integrating OpenAI Whisper and a TensorFlow/Keras Siamese network with sub-300 ms lookup latency while raising $10k in pre-seed funding."
       ]
     },
     {
@@ -138,7 +138,7 @@
       "location": "New York, NY",
       "dates": "September 2021 - September 2024",
       "bullets": [
-        "Performed auto-body repairs including MIG welding, panel alignment, and metal shaping to restore damaged vehicles."
+        "Performed auto-body repairs, including MIG welding, panel alignment, and metal shaping to restore damaged vehicles."
       ]
     }
   ]
