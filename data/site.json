@@ -3,6 +3,7 @@
   "eyebrow": "Mechanical Engineering | Robotics | Aerospace",
   "headline": "Mansour Doumbia - Project Portfolio",
   "tagline": "Harvard mechanical engineering student working on field robotics, RF antenna testing, aerospace systems, controls, and experimental propulsion.",
+  "seeking": "Looking for Summer 2027 engineering internships.",
   "location": "New York, NY",
   "email": "mansourdoumbia@college.harvard.edu",
   "phone": "347-364-4481",
@@ -69,6 +70,12 @@
     "Electrical Engineering",
     "Robotics",
     "Fluid Mechanics"
+  ],
+
+  "interests": [
+    "Top 1% Citi Bike rider",
+    "USAPL powerlifter",
+    "Intermittent hiker"
   ],
 
   "experience": [

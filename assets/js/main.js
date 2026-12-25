@@ -175,6 +175,12 @@ function experienceCard(item) {
   if (headline) headline.textContent = site.headline || "";
   if (tagline) tagline.textContent = site.tagline || "";
 
+  const seekingText = document.getElementById("seekingText");
+  if (seekingText && site.seeking) {
+    seekingText.textContent = site.seeking;
+    seekingText.hidden = false;
+  }
+
   const resumeLink = document.getElementById("resumeLink");
   if (resumeLink) resumeLink.href = site.resumeUrl || "#";
 
@@ -241,6 +247,14 @@ function experienceCard(item) {
     } else {
       coursesCard.style.display = "none";
     }
+  }
+
+  const interestsCard = document.getElementById("interestsCard");
+  const interestsChips = document.getElementById("interestsChips");
+  if (interestsCard && interestsChips && Array.isArray(site.interests) && site.interests.length) {
+    interestsChips.innerHTML = "";
+    site.interests.forEach(x => interestsChips.appendChild(chip(x)));
+    interestsCard.hidden = false;
   }
 
   const experienceList = document.getElementById("experienceList");
