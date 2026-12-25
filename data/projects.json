@@ -103,6 +103,11 @@
           "label": "Automated gimbal scan: the antenna sweeping in azimuth and elevation",
           "src": "assets/videos/Carillon_Gimbal_Scan.mp4",
           "poster": "assets/photos/Carillon_Gimbal_Scan.jpg"
+        },
+        {
+          "label": "Gimbal motion test before the antenna was mounted",
+          "src": "assets/videos/Carillon_Gimbal_Motion_Test.mp4",
+          "poster": "assets/photos/Carillon_Gimbal_Motion_Test_Poster.jpg"
         }
       ],
       "whatIDid": [
