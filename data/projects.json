@@ -96,6 +96,11 @@
           "alt": "Antenna under test on a two-axis gimbal inside a foam-lined test enclosure",
           "caption": "Antenna under test on the two-axis gimbal inside the foam-lined test enclosure.",
           "hero": true
+        },
+        {
+          "src": "assets/photos/Carillon_Antenna_Fixture.jpg",
+          "alt": "Close-up of the antenna under test and an aluminum bracket on the gimbal arm",
+          "caption": "Close-up of the antenna under test on the gimbal, with an aluminum bracket on the gimbal arm."
         }
       ],
       "videos": [
