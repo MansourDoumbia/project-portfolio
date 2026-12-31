@@ -285,6 +285,11 @@
           "alt": "Model rocket with control systems",
           "caption": "Reusable rocket integrating TVC and airbrake subsystems.",
           "hero": true
+        },
+        {
+          "src": "assets/photos/Airbrake_Module.jpg",
+          "alt": "Assembled 3D-printed airbrake module with three flaps and a servo lead",
+          "caption": "Assembled 3D-printed airbrake module with its three deployable flaps."
         }
       ],
       "videos": [
@@ -292,6 +297,11 @@
           "label": "Flight test video",
           "youtubeId": "Pr0mVHKWC3w",
           "startSeconds": 6
+        },
+        {
+          "label": "Airbrake parts on the bench: spiral cam, bulkhead, servo mount and the three flaps",
+          "src": "assets/videos/Airbrake_Parts.mp4",
+          "poster": "assets/photos/Airbrake_Parts_Poster.jpg"
         }
       ],
       "whatIDid": [
